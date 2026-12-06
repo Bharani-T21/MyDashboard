@@ -1,0 +1,174 @@
+
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+body {
+font-family: Arial, sans-serif;
+background-color: whitesmoke;
+color: black;
+}
+.dashboard {
+display: flex;
+min-height: 100vh;
+}
+.sidebar {
+width: 200px;
+background-color: lightgray;
+padding: 20px;
+}
+.sidebar h2 {
+color: darkblue;
+margin-bottom: 30px;
+}
+.sidebar nav {
+display: flex;
+flex-direction: column;
+gap: 15px;
+}
+.sidebar a {
+text-decoration: none;
+color: black;
+padding: 10px;
+transition: 0.3s;
+}
+.sidebar a:hover {
+background-color: lightblue;
+transform: translateX(5px);
+}
+.main-content {
+flex: 1;
+padding: 20px;
+}
+header {
+display: flex;
+justify-content: space-between;
+align-items: center;
+margin-bottom: 25px;
+}
+.header-right {
+display: flex;
+align-items: center;
+gap: 15px;
+}
+.header-right input {
+padding: 8px;
+border: 1px solid gray;
+}
+.summary {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 15px;
+margin-bottom: 25px;
+}
+.card {
+background-color: white;
+padding: 20px;
+border: 1px solid lightgray;
+transition: 0.3s;
+}
+.card:hover {
+transform: translateY(-3px);
+}
+.card h3 {
+margin-bottom: 10px;
+color: gray;
+}
+.card p {
+font-size: 24px;
+color: darkblue;
+}
+.orders {
+background-color: white;
+padding: 20px;
+margin-bottom: 25px;
+}
+.orders h2 {
+margin-bottom: 15px;
+}
+.table-container {
+overflow-x: auto;
+}
+table {
+width: 100%;
+border-collapse: collapse;
+text-align: left;
+}
+th, td {
+padding: 12px;
+border-bottom: 1px solid lightgray;
+}
+th {
+background-color: lightgray;
+}
+.activity {
+background-color: white;
+padding: 20px;
+margin-bottom: 25px;
+}
+.activity h2 {
+margin-bottom: 15px;
+}
+.activity p {
+padding: 10px 0;
+border-bottom: 1px solid lightgray;
+}
+footer {
+text-align: center;
+padding: 15px;
+color: gray;
+}
+@keyframes blink {
+50% {
+opacity: 0.3;
+}
+}
+@media (max-width: 768px) {
+.sidebar {
+width: 160px;
+}
+.summary {
+grid-template-columns: repeat(2, 1fr);
+}
+header {
+flex-direction: column;
+align-items: flex-start;
+gap: 15px;
+}
+}
+@media (max-width: 550px) {
+.dashboard {
+flex-direction: column;
+}
+.sidebar {
+width: 100%;
+}
+.sidebar h2 {
+margin-bottom: 15px;
+}
+.sidebar nav {
+flex-direction: row;
+justify-content: space-between;
+flex-wrap: wrap;
+}
+.main-content {
+padding: 15px;
+}
+.summary {
+grid-template-columns: 1fr;
+}
+.header-right {
+flex-wrap: wrap;
+}
+}
+
+.welcome-image {
+margin-bottom: 25px;
+}
+.welcome-image img {
+width: 100%;
+height: 180px;
+object-fit: cover;
+border-radius: 7px;
+}
